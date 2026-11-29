@@ -1,0 +1,46 @@
+{
+  "gpu": "Tesla V100S-PCIE-32GB",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "precision": "FP32, TF32 off",
+  "batch": 1,
+  "input_frames": 50,
+  "output_frames": 100,
+  "warmup_each_round": 30,
+  "rounds": 3,
+  "samples_each_round": 100,
+  "parameters": {
+    "CR-TCED": 64767,
+    "Dual-stream MLP": 67984
+  },
+  "results": {
+    "eager": {
+      "CR-TCED": {
+        "gpu_median_ms": 5.264383792877197,
+        "gpu_p95_ms": 5.756415963172913,
+        "wall_median_ms": 5.307519808411598,
+        "wall_p95_ms": 5.809777230024338
+      },
+      "Dual-stream MLP": {
+        "gpu_median_ms": 19.16107177734375,
+        "gpu_p95_ms": 20.774879264831544,
+        "wall_median_ms": 19.211100414395332,
+        "wall_p95_ms": 20.818055234849453
+      }
+    },
+    "cuda_graph": {
+      "CR-TCED": {
+        "gpu_median_ms": 0.92467200756073,
+        "gpu_p95_ms": 1.171455979347229,
+        "wall_median_ms": 0.9816903620958328,
+        "wall_p95_ms": 1.317430101335049
+      },
+      "Dual-stream MLP": {
+        "gpu_median_ms": 2.950144052505493,
+        "gpu_p95_ms": 3.4211840629577637,
+        "wall_median_ms": 2.9878076165914536,
+        "wall_p95_ms": 3.4549223259091377
+      }
+    }
+  }
+}

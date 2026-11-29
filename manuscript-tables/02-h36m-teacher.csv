@@ -1,0 +1,6 @@
+Prediction output,First 25 frames (mm),Last 75 frames (mm),Mean (mm)
+SMCE expert,66.017,159.356,136.021
+LMME expert,73.138,152.519,132.674
+Uniform fusion,66.609,151.587,130.342
+Temporal-prior-only fusion,66.007,151.911,130.435
+Conditional routing,65.485,151.004,129.624

@@ -1,0 +1,29 @@
+{
+  "id": "h36m_132_eval_v1",
+  "dataset": "Human3.6M",
+  "train_subjects": [
+    "S1",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "selection_subjects": [
+    "S11"
+  ],
+  "test_subjects": [
+    "S5"
+  ],
+  "fps": 25,
+  "frame_sampling_rate": 2,
+  "input_frames": 50,
+  "output_frames": 100,
+  "test_per_action": 256,
+  "test_seed": 1234,
+  "test_samples": 3840,
+  "model_joints": 22,
+  "mpjpe_joints": 32,
+  "window_sha256": "a67789315df2b7aac1e10ac72cc4fd196695dc3e5cb52028751543c7367ddecb",
+  "joint_rule": "22补全32；[16,20,23,24,28,31]复制[13,19,22,13,27,30]；32关节欧氏误差平均",
+  "position_units": "MPJPE in millimeters, averaged over all 100 predicted frames."
+}

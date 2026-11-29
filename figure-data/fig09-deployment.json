@@ -1,0 +1,22 @@
+{
+  "model_order": [
+    "fusion_teacher",
+    "SMCE",
+    "LMME",
+    "student"
+  ],
+  "cuda_event_median_ms": [
+    83.84460830688477,
+    77.67245101928711,
+    5.376512050628662,
+    5.260271787643433
+  ],
+  "parameters": [
+    219090,
+    140881,
+    64767,
+    64767
+  ],
+  "speedup": 15.939216012343461,
+  "parameter_reduction_fraction": 0.7043817609201698
+}

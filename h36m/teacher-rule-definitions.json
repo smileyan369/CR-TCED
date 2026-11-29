@@ -1,0 +1,10 @@
+{
+  "uniform": "wS=0.5",
+  "linear": "wS=1-(t-1)/99",
+  "effective_prior": "wS=sigmoid(2*logit(pS11))",
+  "conditional": "Original CR-TES checkpoint forward",
+  "SMCE": "wS=1",
+  "LMME": "wS=0",
+  "raw_prior": "wS=pS11 (additional diagnostic)",
+  "hard_risk": "wS=1[rS<=rL] (additional diagnostic)"
+}
