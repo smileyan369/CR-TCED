@@ -2,6 +2,8 @@
 
 Supporting results for *Conditional Risk Routing and Temporally Complementary Expert Distillation for Human Motion Prediction*.
 
+[Training code and instructions](training/README.md) cover the fusion teacher, the student, and balanced distillation on Human3.6M and GRAB, along with GRAB preprocessing.
+
 ## Find a result
 
 | Manuscript item | Data |
@@ -33,6 +35,12 @@ print(f"Q: {(frame_error / reference).mean():.5f}")  # 0.95036
 
 The teacher error archive uses the same window order. Its method arrays contain per-window, per-frame MPJPE. The action labels identify the 15 test actions. The validation sweep archive contains aggregated error measurements and index metadata.
 
-## Original datasets
+## Dataset access
 
-Access the motion capture recordings and ground-truth poses through the original providers under their respective terms: [Human3.6M](https://vision.imar.ro/human3.6m/description.php) and [GRAB](https://grab.is.tue.mpg.de/). This release distributes derived measurements, evaluation settings and index metadata.
+Download the source data from the providers under their respective terms.
+
+| Resource | Access |
+|---|---|
+| Human3.6M | [Official dataset](https://vision.imar.ro/human3.6m/description.php) and [siMLPe data preparation instructions for the TXT layout](https://github.com/dulucas/siMLPe#data-preparation) |
+| GRAB | [Official dataset](https://grab.is.tue.mpg.de/) |
+| SMPL-X, used to preprocess GRAB | [Official model access](https://smpl-x.is.tue.mpg.de/) |

@@ -1,0 +1,122 @@
+{
+  "S5/directions_1.txt": {
+    "sha256": "df22b62f5e1a52e8baf48d3a235cd95b3a0da430974569c58183c68ff08fad6d",
+    "bytes": 5289725
+  },
+  "S5/directions_2.txt": {
+    "sha256": "d87109e8a9946712c4e03b8d31b054aec72119bd5f87c047636fe33054f63c5d",
+    "bytes": 2197958
+  },
+  "S5/discussion_1.txt": {
+    "sha256": "c6ee5be87f2da294d67590f898dd0fd3ffeb0030c6d0496dcf549310dc7ae6db",
+    "bytes": 6483141
+  },
+  "S5/discussion_2.txt": {
+    "sha256": "5655020533220b69be5fae50b5762ff41f85e92280c692bfb5140b3c4cc1d321",
+    "bytes": 6314217
+  },
+  "S5/eating_1.txt": {
+    "sha256": "b4dbf88e4a3f1d5ff5e0ca776743e7b98045c40d05e117536a4fa856690fd558",
+    "bytes": 3487882
+  },
+  "S5/eating_2.txt": {
+    "sha256": "11920eaf3cd3263de265358172b2cb67c81bf9648c3454748012eeca48285972",
+    "bytes": 2482471
+  },
+  "S5/greeting_1.txt": {
+    "sha256": "2ca9dacc12ff13e4895ad68a9d08e48aecd8dd17cc894f34fe82642aaa4628c4",
+    "bytes": 1569043
+  },
+  "S5/greeting_2.txt": {
+    "sha256": "9645ab2a98b2f919b03ad6168b73f379f2d8d66902a68a87b71a6feb3ddc6aee",
+    "bytes": 3405428
+  },
+  "S5/phoning_1.txt": {
+    "sha256": "cfee56cfe8d3270f6b82383578b7e59c4e2bc6cc73341e258befbaeb04eb3741",
+    "bytes": 3488905
+  },
+  "S5/phoning_2.txt": {
+    "sha256": "5a34c3a9eeb4d04292882a752eb20fec57c962694c6810bac14364819646ce21",
+    "bytes": 2219169
+  },
+  "S5/posing_1.txt": {
+    "sha256": "ffbbca3438d6f5f2bce6459f0ddb3863df0fadd41336ca4e3aea2b96227c5eb0",
+    "bytes": 2386803
+  },
+  "S5/posing_2.txt": {
+    "sha256": "ea1ced328cc87a390958214503ee1385ab727fa962a0627ab9acf0b41d61856f",
+    "bytes": 2004488
+  },
+  "S5/purchases_1.txt": {
+    "sha256": "d6de05959729c5002a9a16253d940602a30d623729fefdaa4c0698b094046fac",
+    "bytes": 2642115
+  },
+  "S5/purchases_2.txt": {
+    "sha256": "b3f24d0a85a7a6852fb69b103e244995caf6036ba265edb515510d3434f0fbe2",
+    "bytes": 3326144
+  },
+  "S5/sitting_1.txt": {
+    "sha256": "55cf406aadfaaff39c4bf3b730204557777516b8d9de5ea828ac79215a15c3ee",
+    "bytes": 4193607
+  },
+  "S5/sitting_2.txt": {
+    "sha256": "093d329d6ac86473cc520f61207ce1a9ba91fd60a0bc542c72d1ea30e7b533d0",
+    "bytes": 4129631
+  },
+  "S5/sittingdown_1.txt": {
+    "sha256": "41c788552fd594429e53f7486ff15383c413dccfcfa076a0bcf2bcdcd9aca968",
+    "bytes": 5530884
+  },
+  "S5/sittingdown_2.txt": {
+    "sha256": "75603bbab5c982d0f68828fe7a1d3117ce887f519c2e1a8b8ae19c73861bee87",
+    "bytes": 4173370
+  },
+  "S5/smoking_1.txt": {
+    "sha256": "2a537c704019027c086db6b666a8141ac2b94d46f9eb340db791799ca16673de",
+    "bytes": 3405161
+  },
+  "S5/smoking_2.txt": {
+    "sha256": "7dc6debb894ac547f1ca178fccf33009d1b1a8944ce5dd31e9174d0d49a5b9ae",
+    "bytes": 3642029
+  },
+  "S5/takingphoto_1.txt": {
+    "sha256": "751d9a3808eea44833e6c45a62351e887af6a1dfe87802779ec8484258dc0ace",
+    "bytes": 3535628
+  },
+  "S5/takingphoto_2.txt": {
+    "sha256": "b25ac882971d86ba0f09b8460415b95f3981e3e0e0b485fe298131d79c58a6a4",
+    "bytes": 2959856
+  },
+  "S5/waiting_1.txt": {
+    "sha256": "ce4fecf3635849802bc3be669a978ec2a2f170447e53272d304123abb21cf37f",
+    "bytes": 4807544
+  },
+  "S5/waiting_2.txt": {
+    "sha256": "57e4cffaca7726254ea08145dd6faddd6be3a003550259d6ec166bc62f6f4233",
+    "bytes": 5164338
+  },
+  "S5/walking_1.txt": {
+    "sha256": "4cafe13670c21f34204278c58333238cba74d777e82913f34686701d9b6d6fd8",
+    "bytes": 3192649
+  },
+  "S5/walking_2.txt": {
+    "sha256": "c8ddcb99ebae70999977073c430a872b4d9b7f55ede108d28825bc8d3a75b0e3",
+    "bytes": 2682657
+  },
+  "S5/walkingdog_1.txt": {
+    "sha256": "a91af36047ed5e14adae575aafb59fbfc0dfbcfec57881ec478e4a5a33296385",
+    "bytes": 2062470
+  },
+  "S5/walkingdog_2.txt": {
+    "sha256": "f719a1b772f83593268b49e3545ff2e1a260da536b84ec06004b234fc782a672",
+    "bytes": 2274920
+  },
+  "S5/walkingtogether_1.txt": {
+    "sha256": "2f5cecd343ebc897532a554d687bd660a7085d1ded92bebf7545994e5546ad2f",
+    "bytes": 3208483
+  },
+  "S5/walkingtogether_2.txt": {
+    "sha256": "91181ffdd1aa01ca09cafc1985340f470cd1fc35b486febf54b2051b05b031e0",
+    "bytes": 3173103
+  }
+}

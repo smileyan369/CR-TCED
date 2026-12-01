@@ -1,0 +1,4 @@
+# GRAB validates these files against SHA-256 hashes from the archived run.
+training/grab/源码/** -text
+training/grab/公共依赖/S1先验.csv -text
+training/grab/S10测试窗口.json -text

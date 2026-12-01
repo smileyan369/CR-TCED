@@ -1,0 +1,44 @@
+{
+  "源码/对比模型GRAB/common/model_adapters.py": {
+    "sha256": "f55e3a009202d7e633abaf2631b8f888d3bf726f5638a457a73002487a5d606c"
+  },
+  "源码/对比模型GRAB/common/grab_data.py": {
+    "sha256": "eb3b3701456ba20de14126bf7095f8f9e2da690fb048394e03e25765a32f466e"
+  },
+  "源码/paper_metrics.py": {
+    "sha256": "3802d9cd6ae043fb44924b391e593fe32bed9eca369f0d954bcf1932e2bd56ab"
+  },
+  "源码/grab_teacher.py": {
+    "sha256": "ec0032f1ca67883bf9bf5b91b61f107bf7e571398e3728386b75fa0e8f9c8ae8"
+  },
+  "公共依赖/初始学生.pt": {
+    "sha256": "a56d98983e7128d6816b60c110f933f5fa59b029c958626651bc8284bd5b6984"
+  },
+  "公共依赖/冻结教师.pt": {
+    "sha256": "c5dd3e87c2c66fbe8fbf919b11d0d369c920a8669665696494d64a33fbc520de"
+  },
+  "公共依赖/S1先验.csv": {
+    "sha256": "721919f3cbbe5b0f316b6f30ae37ade9bedda653a70947820465ff42ec7850a1"
+  },
+  "源码/对比模型GRAB/models/TCED/hybrid_model.py": {
+    "sha256": "5a6d6611cbcd1b2a9bb1ea8446f941533bd4c534530bc71a16673635c849be7d"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/ahmp.py": {
+    "sha256": "b23763dcd787a40e87b24afc605cbf9218831825684f78ad2beb3c49204d7572"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/config.py": {
+    "sha256": "c82cbd64f8f822ef23bd2b22adc2ced3db42e0327e5c64a83ea0341bd21df005"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/DataLoader.py": {
+    "sha256": "ffcded30f1b4accb506b8c4052e7fbe5072128df5147dc56dd9b0a2527fceba8"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/model.py": {
+    "sha256": "acd19d86305ad01af59cd381df3c9f9fb4391a8bf3b8cb1e03134e43854c32e5"
+  },
+  "源码/对比模型GRAB/models/TCED/thtformer/mtup.py": {
+    "sha256": "613388b60a4f0c3abd4bff030036d517c04f6aee75766bd77282d22d2fa65a4b"
+  }
+}

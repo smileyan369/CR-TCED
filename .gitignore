@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/training/h36m/checkpoints/
+/training/h36m/runs/
+/training/h36m/cache/
+/training/h36m/data/
+/training/grab/checkpoints/
+/training/grab/runs/
+/training/grab/缓存/
+/training/grab/00_原学生复测/
+/training/grab/01_CR-TCED平衡蒸馏/
+/training/grab/02_普通目标同预算续训/
+/training/grab/*.npz
